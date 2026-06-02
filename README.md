@@ -35,7 +35,17 @@ cp -r content-distribution-team-opencode/.opencode/agents/* ~/.config/opencode/a
 
 ### 前置要求
 
-- **小红书操作**：需已安装 `xiaohongshu-skills`（[安装说明](https://github.com/yixiangWangTrv/xiaohongshu-skills)）
+> **⚠️ 重要：小红书 Skill 必须使用风控分支**
+>
+> 小红书操作必须安装 `xiaohongshu-skills` 的 **`risk-control` 分支**，该分支包含完整的频率控制和反风控策略，可有效避免账号被限流或封禁。
+>
+> ```bash
+> # 安装风控分支（必须）
+> npx skills install https://github.com/yixiangWangTrv/xiaohongshu-skills#risk-control -g
+> ```
+>
+> **不要使用 main 分支**，main 分支缺少风控保护，高频操作可能导致账号异常。
+
 - **微信公众号发布**：需配置环境变量 `WECHAT_APPID` 和 `WECHAT_SECRET`
 - **微信文章搜索**：需 Node.js 和 `cheerio` 包
 
