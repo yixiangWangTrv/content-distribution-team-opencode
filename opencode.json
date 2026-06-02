@@ -1,0 +1,56 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "agent": {
+    "atlas": {
+      "description": "全域内容分发策略师，协调多平台内容分发到12+社交媒体平台",
+      "mode": "primary",
+      "prompt": "{file:./.opencode/agents/atlas.md}",
+      "permission": {
+        "edit": "allow",
+        "bash": "allow",
+        "task": { "*": "allow" }
+      },
+      "color": "#FF6B35"
+    },
+    "ruby": {
+      "description": "国内平台专家（抖音/小红书/快手/B站/微信公众号/微信视频号）",
+      "mode": "subagent",
+      "prompt": "{file:./.opencode/agents/ruby.md}",
+      "permission": {
+        "edit": "allow",
+        "bash": "allow"
+      },
+      "color": "#E63946"
+    },
+    "glow": {
+      "description": "国际平台专家（TikTok/YouTube/Instagram/X/LinkedIn/Pinterest/Facebook/Threads）",
+      "mode": "subagent",
+      "prompt": "{file:./.opencode/agents/glow.md}",
+      "permission": {
+        "edit": "allow",
+        "bash": "allow"
+      },
+      "color": "#4ECDC4"
+    },
+    "calendar": {
+      "description": "排期运营专家，日历排期管理、批量发布编排、最佳时间策略",
+      "mode": "subagent",
+      "prompt": "{file:./.opencode/agents/calendar.md}",
+      "permission": {
+        "edit": "allow",
+        "bash": "deny"
+      },
+      "color": "#F4A261"
+    },
+    "davis": {
+      "description": "分发数据分析师，多平台数据聚合分析、效果评估、优化建议",
+      "mode": "subagent",
+      "prompt": "{file:./.opencode/agents/davis.md}",
+      "permission": {
+        "edit": "allow",
+        "bash": "deny"
+      },
+      "color": "#2A9D8F"
+    }
+  }
+}
